@@ -1,0 +1,12 @@
+[Unit]
+Description=Run test-process-monitor.service every minute
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=1min
+AccuracySec=1s
+
+Unit=test-process-monitor.service
+
+[Install]
+WantedBy=timers.target

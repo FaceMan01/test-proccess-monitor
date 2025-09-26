@@ -1,0 +1,13 @@
+[Unit]
+Description=Process Monitoring Service for 'test'
+
+[Service]
+Type=oneshot
+
+ExecStart=/usr/local/bin/test_process_monitor.sh
+
+User=root
+Group=root
+
+[Install]
+WantedBy=multi-user.target
